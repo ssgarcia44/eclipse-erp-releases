@@ -1,6 +1,6 @@
 {
     "schemaVersion":  "1.0",
-    "publishedAtUtc":  "2026-12-03T18:01:22Z",
+    "publishedAtUtc":  "2026-12-03T18:02:01Z",
     "hub":  {
                 "version":  "2.0.1",
                 "url":  "https://github.com/ssgarcia44/eclipse-erp-releases/releases/download/hub-v2.0.1/EclipseHub-2.0.1.zip",
@@ -161,6 +161,15 @@
                                 "sha256":  "d8e1973816d5d8e3aa7e3132bca4dacabd5fb27f6b867dafcb1c664064031cef",
                                 "mandatory":  false,
                                 "changelog":  "Actualizacion de Eclipse API Server con nucleo v2.0.1 certificado."
+                            },
+                    "web":  {
+                                "version":  "2.0.1",
+                                "minHubVersion":  "2.0.0",
+                                "minDbVersion":  "2026.12.01",
+                                "url":  "https://github.com/ssgarcia44/eclipse-erp-releases/releases/download/web-v2.0.1/web-2.0.1.zip",
+                                "sha256":  "38a89e37ce82707a212a90db93dc5e833889d880ee3f76933dedf5312966f01b",
+                                "mandatory":  false,
+                                "changelog":  "Portal Web Blazor con guardado de cambios pendientes, estilos Android/PWA y nucleo v2.0.1."
                             }
                 }
 }
