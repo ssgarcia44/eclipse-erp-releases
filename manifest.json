@@ -1,6 +1,6 @@
 {
     "schemaVersion":  "1.0",
-    "publishedAtUtc":  "2026-12-03T17:59:25Z",
+    "publishedAtUtc":  "2026-12-03T17:59:37Z",
     "hub":  {
                 "version":  "2.0.1",
                 "url":  "https://github.com/ssgarcia44/eclipse-erp-releases/releases/download/hub-v2.0.1/EclipseHub-2.0.1.zip",
@@ -71,6 +71,15 @@
                                   "sha256":  "bb0ac41cdacd7f4526a7d147e24e2a3c11035d05c2dd0128a6b897826ebc6f77",
                                   "mandatory":  false,
                                   "changelog":  "Contabilidad NIIF 18, partida doble estricta bimoneda VES/USD y auditoria de asientos certificada."
-                              }
+                              },
+                    "contacfg":  {
+                                     "version":  "2.0.1",
+                                     "minHubVersion":  "2.0.0",
+                                     "minDbVersion":  "2026.12.01",
+                                     "url":  "https://github.com/ssgarcia44/eclipse-erp-releases/releases/download/contacfg-v2.0.1/contacfg-2.0.1.zip",
+                                     "sha256":  "fe2b537e05d575c719df6b2e24082652976b19e1977ccbd68635bf933fa18320",
+                                     "mandatory":  false,
+                                     "changelog":  "Parametros contables NIIF 18 y enlace automatico actualizado a v2.0.1."
+                                 }
                 }
 }
