@@ -1,6 +1,6 @@
 {
     "schemaVersion":  "1.0",
-    "publishedAtUtc":  "2026-12-03T17:58:41Z",
+    "publishedAtUtc":  "2026-12-03T17:58:53Z",
     "hub":  {
                 "version":  "2.0.1",
                 "url":  "https://github.com/ssgarcia44/eclipse-erp-releases/releases/download/hub-v2.0.1/EclipseHub-2.0.1.zip",
@@ -35,6 +35,15 @@
                                   "sha256":  "50773ef01d8c5b97f35ea3d1669535342ece1dbf0d423cff7c469461b14056d4",
                                   "mandatory":  false,
                                   "changelog":  "Facturacion con matriz de formatos/impresoras, Notas de Credito con enlace automatico a CxC y pie de pagina anclado en Carta/Media Carta."
-                              }
+                              },
+                    "purchases":  {
+                                      "version":  "2.0.1",
+                                      "minHubVersion":  "2.0.0",
+                                      "minDbVersion":  "2026.12.01",
+                                      "url":  "https://github.com/ssgarcia44/eclipse-erp-releases/releases/download/purchases-v2.0.1/purchases-2.0.1.zip",
+                                      "sha256":  "ed1c2406512876019943cf7c70205894cb94c8843a555f6063995eeec39f19b0",
+                                      "mandatory":  false,
+                                      "changelog":  "Totalizacion de compras Contado/Credito/Mixto con Tesoreria, retenciones IVA/ISLR/Municipal y anulacion ACID."
+                                  }
                 }
 }
