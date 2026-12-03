@@ -1,6 +1,6 @@
 {
     "schemaVersion":  "1.0",
-    "publishedAtUtc":  "2026-12-03T17:59:15Z",
+    "publishedAtUtc":  "2026-12-03T17:59:25Z",
     "hub":  {
                 "version":  "2.0.1",
                 "url":  "https://github.com/ssgarcia44/eclipse-erp-releases/releases/download/hub-v2.0.1/EclipseHub-2.0.1.zip",
@@ -62,6 +62,15 @@
                                 "sha256":  "f80c93886b5e92a5478f77bd53cd96a08b1729e8d03aab51ca4e3e01844f6c2c",
                                 "mandatory":  false,
                                 "changelog":  "Actualizacion de nucleo comercial Eclipse ERP v2.0.1 y mejoras de estabilidad."
-                            }
+                            },
+                    "conta":  {
+                                  "version":  "2.0.1",
+                                  "minHubVersion":  "2.0.0",
+                                  "minDbVersion":  "2026.12.01",
+                                  "url":  "https://github.com/ssgarcia44/eclipse-erp-releases/releases/download/conta-v2.0.1/conta-2.0.1.zip",
+                                  "sha256":  "bb0ac41cdacd7f4526a7d147e24e2a3c11035d05c2dd0128a6b897826ebc6f77",
+                                  "mandatory":  false,
+                                  "changelog":  "Contabilidad NIIF 18, partida doble estricta bimoneda VES/USD y auditoria de asientos certificada."
+                              }
                 }
 }
