@@ -1,6 +1,6 @@
 {
     "schemaVersion":  "1.0",
-    "publishedAtUtc":  "2026-12-03T17:57:58Z",
+    "publishedAtUtc":  "2026-12-03T17:58:14Z",
     "hub":  {
                 "version":  "2.0.1",
                 "url":  "https://github.com/ssgarcia44/eclipse-erp-releases/releases/download/hub-v2.0.1/EclipseHub-2.0.1.zip",
@@ -9,6 +9,14 @@
                 "changelog":  "Sistema de actualizaciones en la nube (GitHub Releases), badges modulares, visor de changelog y Eclipse.Updater con Splash animado."
             },
     "modules":  {
-
+                    "admin":  {
+                                  "version":  "2.0.1",
+                                  "minHubVersion":  "2.0.0",
+                                  "minDbVersion":  "2026.12.01",
+                                  "url":  "https://github.com/ssgarcia44/eclipse-erp-releases/releases/download/admin-v2.0.1/admin-2.0.1.zip",
+                                  "sha256":  "52efe457f8793fa1cee08c4413b97f51a9e098ed452123364975756b8dbc09f2",
+                                  "mandatory":  false,
+                                  "changelog":  "Estandarizacion UX/temas, gestion de depositos, motor de impresion unificado y certificacion E2E 4 Cuadres."
+                              }
                 }
 }
