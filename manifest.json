@@ -1,12 +1,12 @@
 {
     "schemaVersion":  "1.0",
-    "publishedAtUtc":  "2026-12-03T18:02:01Z",
+    "publishedAtUtc":  "2026-12-03T19:20:52Z",
     "hub":  {
-                "version":  "2.0.1",
-                "url":  "https://github.com/ssgarcia44/eclipse-erp-releases/releases/download/hub-v2.0.1/EclipseHub-2.0.1.zip",
-                "sha256":  "7cb4c059ca6930101f4901acc499d27541518fac6368ebe94a8a42ab952e7936",
+                "version":  "2.0.2",
+                "url":  "https://github.com/ssgarcia44/eclipse-erp-releases/releases/download/hub-v2.0.2/EclipseHub-2.0.2.zip",
+                "sha256":  "050f61974e380a1844e93500a2bf5b184a543acaaaebdb2d4f73eef769619b9e",
                 "mandatory":  false,
-                "changelog":  "Sistema de actualizaciones en la nube (GitHub Releases), badges modulares, visor de changelog y Eclipse.Updater con Splash animado."
+                "changelog":  "Corrección de bloqueo de DLLs compartidas (delegación automática y por lote a Eclipse.Updater.exe), badges corregidos y soporte 100% dinámico para módulos nuevos desde la nube."
             },
     "modules":  {
                     "admin":  {
