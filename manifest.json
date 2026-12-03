@@ -1,6 +1,6 @@
 {
     "schemaVersion":  "1.0",
-    "publishedAtUtc":  "2026-12-03T18:00:44Z",
+    "publishedAtUtc":  "2026-12-03T18:00:54Z",
     "hub":  {
                 "version":  "2.0.1",
                 "url":  "https://github.com/ssgarcia44/eclipse-erp-releases/releases/download/hub-v2.0.1/EclipseHub-2.0.1.zip",
@@ -134,6 +134,15 @@
                                        "sha256":  "577b54a124f4687e80c232691495746fa837fb551ded0c2f329d5d9e25c45a31",
                                        "mandatory":  false,
                                        "changelog":  "Cierre mensual prorrateado con Fondo de Reserva, gasto desde CxP y refresco de FeatureFlag."
-                                   }
+                                   },
+                    "parking":  {
+                                    "version":  "2.0.1",
+                                    "minHubVersion":  "2.0.0",
+                                    "minDbVersion":  "2026.12.01",
+                                    "url":  "https://github.com/ssgarcia44/eclipse-erp-releases/releases/download/parking-v2.0.1/parking-2.0.1.zip",
+                                    "sha256":  "1f96be9ec3ed912dfa18e6529beb15228c04edf8744a6429b00daaf11ac4d95e",
+                                    "mandatory":  false,
+                                    "changelog":  "Actualizacion de nucleo Eclipse ERP v2.0.1 y mejoras de estabilidad."
+                                }
                 }
 }
