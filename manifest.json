@@ -1,22 +1,22 @@
 {
     "schemaVersion":  "1.0",
-    "publishedAtUtc":  "2026-12-03T19:32:50Z",
+    "publishedAtUtc":  "2026-12-28T15:30:51Z",
     "hub":  {
                 "version":  "2.0.3",
                 "url":  "https://github.com/ssgarcia44/eclipse-erp-releases/releases/download/hub-v2.0.3/EclipseHub-2.0.3.zip",
                 "sha256":  "be8c3d6da6c1502734dcdc36a716e63663a36ce4ea0d0bf0482a33fbbd139d1f",
                 "mandatory":  false,
-                "changelog":  "Protección Anti-Downgrade en bibliotecas núcleo compartidas (nunca degrada DLLs más recientes al instalar módulos), actualización por lote sin bloqueos y módulos dinámicos."
+                "changelog":  "ProtecciÃ³n Anti-Downgrade en bibliotecas nÃºcleo compartidas (nunca degrada DLLs mÃ¡s recientes al instalar mÃ³dulos), actualizaciÃ³n por lote sin bloqueos y mÃ³dulos dinÃ¡micos."
             },
     "modules":  {
                     "admin":  {
-                                  "version":  "2.0.1",
+                                  "version":  "2.0.2",
                                   "minHubVersion":  "2.0.0",
                                   "minDbVersion":  "2026.12.01",
-                                  "url":  "https://github.com/ssgarcia44/eclipse-erp-releases/releases/download/admin-v2.0.1/admin-2.0.1.zip",
-                                  "sha256":  "52efe457f8793fa1cee08c4413b97f51a9e098ed452123364975756b8dbc09f2",
+                                  "url":  "https://github.com/ssgarcia44/eclipse-erp-releases/releases/download/admin-v2.0.2/admin-2.0.2.zip",
+                                  "sha256":  "2c24877654995068fc84576047141fe70f7cb650d173b8d4728ad3f80642433e",
                                   "mandatory":  false,
-                                  "changelog":  "Estandarizacion UX/temas, gestion de depositos, motor de impresion unificado y certificacion E2E 4 Cuadres."
+                                  "changelog":  "Continuidad de sesion transversal (adaptador Administrativo), migracion segura de FKs multiempresa y estabilizacion integral v2.0.2."
                               },
                     "pos":  {
                                 "version":  "2.0.1",
