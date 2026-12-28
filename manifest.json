@@ -1,6 +1,6 @@
 {
     "schemaVersion":  "1.0",
-    "publishedAtUtc":  "2026-12-28T16:22:05Z",
+    "publishedAtUtc":  "2026-12-28T16:22:24Z",
     "hub":  {
                 "version":  "2.0.4",
                 "url":  "https://github.com/ssgarcia44/eclipse-erp-releases/releases/download/hub-v2.0.4/EclipseHub-2.0.4.zip",
@@ -91,13 +91,13 @@
                                    "changelog":  "Monitor de licencias en tiempo real, continuidad de sesion transversal y cierre/reverso de nomina v2.0.3."
                                },
                     "licoreria":  {
-                                      "version":  "2.0.1",
+                                      "version":  "2.0.3",
                                       "minHubVersion":  "2.0.0",
                                       "minDbVersion":  "2026.12.01",
-                                      "url":  "https://github.com/ssgarcia44/eclipse-erp-releases/releases/download/licoreria-v2.0.1/licoreria-2.0.1.zip",
-                                      "sha256":  "19da6bf2b64f9e6d46eb8256daad1ac3d3a6fb4a475bf744428cedde3d333ed3",
+                                      "url":  "https://github.com/ssgarcia44/eclipse-erp-releases/releases/download/licoreria-v2.0.3/licoreria-2.0.3.zip",
+                                      "sha256":  "237e971120b1eb595be3b9847f0b4ca4a5c924f6f4476223d826a818d075060a",
                                       "mandatory":  false,
-                                      "changelog":  "Multi-empaque, envases retornables, proteccion contra doble facturacion en consignacion y bloqueo FeatureFlag."
+                                      "changelog":  "Monitor de licencias en tiempo real, continuidad de sesion transversal y control de licores/envases v2.0.3."
                                   },
                     "clinicalab":  {
                                        "version":  "2.0.1",
