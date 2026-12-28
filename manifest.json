@@ -1,6 +1,6 @@
 {
     "schemaVersion":  "1.0",
-    "publishedAtUtc":  "2026-12-28T16:21:26Z",
+    "publishedAtUtc":  "2026-12-28T16:21:46Z",
     "hub":  {
                 "version":  "2.0.4",
                 "url":  "https://github.com/ssgarcia44/eclipse-erp-releases/releases/download/hub-v2.0.4/EclipseHub-2.0.4.zip",
@@ -73,13 +73,13 @@
                                   "changelog":  "Adaptador de continuidad de sesion para asientos contables NIIF 18, monitor de licencias en tiempo real y estabilidad v2.0.3."
                               },
                     "contacfg":  {
-                                     "version":  "2.0.1",
+                                     "version":  "2.0.3",
                                      "minHubVersion":  "2.0.0",
                                      "minDbVersion":  "2026.12.01",
-                                     "url":  "https://github.com/ssgarcia44/eclipse-erp-releases/releases/download/contacfg-v2.0.1/contacfg-2.0.1.zip",
-                                     "sha256":  "fe2b537e05d575c719df6b2e24082652976b19e1977ccbd68635bf933fa18320",
+                                     "url":  "https://github.com/ssgarcia44/eclipse-erp-releases/releases/download/contacfg-v2.0.3/contacfg-2.0.3.zip",
+                                     "sha256":  "f857db363211acf7090b14533de115893585f4b37b95a4b9bb3fbd81fe278ce9",
                                      "mandatory":  false,
-                                     "changelog":  "Parametros contables NIIF 18 y enlace automatico actualizado a v2.0.1."
+                                     "changelog":  "Monitor de licencias en tiempo real, continuidad de sesion transversal y parametros contables NIIF 18 v2.0.3."
                                  },
                     "nomina":  {
                                    "version":  "2.0.1",
