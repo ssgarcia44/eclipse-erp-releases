@@ -1,6 +1,6 @@
 {
     "schemaVersion":  "1.0",
-    "publishedAtUtc":  "2026-12-28T16:22:24Z",
+    "publishedAtUtc":  "2026-12-28T16:22:35Z",
     "hub":  {
                 "version":  "2.0.4",
                 "url":  "https://github.com/ssgarcia44/eclipse-erp-releases/releases/download/hub-v2.0.4/EclipseHub-2.0.4.zip",
@@ -100,13 +100,13 @@
                                       "changelog":  "Monitor de licencias en tiempo real, continuidad de sesion transversal y control de licores/envases v2.0.3."
                                   },
                     "clinicalab":  {
-                                       "version":  "2.0.1",
+                                       "version":  "2.0.3",
                                        "minHubVersion":  "2.0.0",
                                        "minDbVersion":  "2026.12.01",
-                                       "url":  "https://github.com/ssgarcia44/eclipse-erp-releases/releases/download/clinicalab-v2.0.1/clinicalab-2.0.1.zip",
-                                       "sha256":  "d79f899b2c188a9ffc163305f4ca2bb8babd05b9dc7ab80b238f0a0a0a7fe7d4",
+                                       "url":  "https://github.com/ssgarcia44/eclipse-erp-releases/releases/download/clinicalab-v2.0.3/clinicalab-2.0.3.zip",
+                                       "sha256":  "13396f68eae1415ba0f1af2d3b4a16448d626844018434198119dd4d939974b2",
                                        "mandatory":  false,
-                                       "changelog":  "Bloqueo de solo lectura LIS en ordenes validadas y actualizacion de nucleo v2.0.1."
+                                       "changelog":  "Monitor de licencias en tiempo real, continuidad de sesion transversal y modulo HIS/LIS v2.0.3."
                                    },
                     "almacen":  {
                                     "version":  "2.0.1",
