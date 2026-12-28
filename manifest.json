@@ -1,6 +1,6 @@
 {
     "schemaVersion":  "1.0",
-    "publishedAtUtc":  "2026-12-28T16:23:04Z",
+    "publishedAtUtc":  "2026-12-28T16:23:16Z",
     "hub":  {
                 "version":  "2.0.4",
                 "url":  "https://github.com/ssgarcia44/eclipse-erp-releases/releases/download/hub-v2.0.4/EclipseHub-2.0.4.zip",
@@ -127,13 +127,13 @@
                                        "changelog":  "Monitor de licencias en tiempo real, continuidad de sesion transversal y ordenes de produccion v2.0.3."
                                    },
                     "condominio":  {
-                                       "version":  "2.0.1",
+                                       "version":  "2.0.3",
                                        "minHubVersion":  "2.0.0",
                                        "minDbVersion":  "2026.12.01",
-                                       "url":  "https://github.com/ssgarcia44/eclipse-erp-releases/releases/download/condominio-v2.0.1/condominio-2.0.1.zip",
-                                       "sha256":  "577b54a124f4687e80c232691495746fa837fb551ded0c2f329d5d9e25c45a31",
+                                       "url":  "https://github.com/ssgarcia44/eclipse-erp-releases/releases/download/condominio-v2.0.3/condominio-2.0.3.zip",
+                                       "sha256":  "7e653225ae5ad2fd3962a15bf4ba82d6117a1b59a00bf9cbf8a8b6d256547f3a",
                                        "mandatory":  false,
-                                       "changelog":  "Cierre mensual prorrateado con Fondo de Reserva, gasto desde CxP y refresco de FeatureFlag."
+                                       "changelog":  "Monitor de licencias en tiempo real, continuidad de sesion transversal y cierre mensual prorrateado v2.0.3."
                                    },
                     "parking":  {
                                     "version":  "2.0.1",
