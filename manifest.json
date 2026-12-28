@@ -1,6 +1,6 @@
 {
     "schemaVersion":  "1.0",
-    "publishedAtUtc":  "2026-12-28T16:23:16Z",
+    "publishedAtUtc":  "2026-12-28T16:23:26Z",
     "hub":  {
                 "version":  "2.0.4",
                 "url":  "https://github.com/ssgarcia44/eclipse-erp-releases/releases/download/hub-v2.0.4/EclipseHub-2.0.4.zip",
@@ -136,13 +136,13 @@
                                        "changelog":  "Monitor de licencias en tiempo real, continuidad de sesion transversal y cierre mensual prorrateado v2.0.3."
                                    },
                     "parking":  {
-                                    "version":  "2.0.1",
+                                    "version":  "2.0.3",
                                     "minHubVersion":  "2.0.0",
                                     "minDbVersion":  "2026.12.01",
-                                    "url":  "https://github.com/ssgarcia44/eclipse-erp-releases/releases/download/parking-v2.0.1/parking-2.0.1.zip",
-                                    "sha256":  "1f96be9ec3ed912dfa18e6529beb15228c04edf8744a6429b00daaf11ac4d95e",
+                                    "url":  "https://github.com/ssgarcia44/eclipse-erp-releases/releases/download/parking-v2.0.3/parking-2.0.3.zip",
+                                    "sha256":  "f59270d7acfa1162ab882872e27c9e21f695b0b20d0d1908be7c0cd77f0de523",
                                     "mandatory":  false,
-                                    "changelog":  "Actualizacion de nucleo Eclipse ERP v2.0.1 y mejoras de estabilidad."
+                                    "changelog":  "Monitor de licencias en tiempo real, continuidad de sesion transversal y control de estacionamiento v2.0.3."
                                 },
                     "config":  {
                                    "version":  "2.0.1",
