@@ -1,12 +1,12 @@
 {
     "schemaVersion":  "1.0",
-    "publishedAtUtc":  "2026-12-28T15:30:51Z",
+    "publishedAtUtc":  "2026-12-28T16:03:04Z",
     "hub":  {
-                "version":  "2.0.3",
-                "url":  "https://github.com/ssgarcia44/eclipse-erp-releases/releases/download/hub-v2.0.3/EclipseHub-2.0.3.zip",
-                "sha256":  "be8c3d6da6c1502734dcdc36a716e63663a36ce4ea0d0bf0482a33fbbd139d1f",
+                "version":  "2.0.4",
+                "url":  "https://github.com/ssgarcia44/eclipse-erp-releases/releases/download/hub-v2.0.4/EclipseHub-2.0.4.zip",
+                "sha256":  "b2cbe2777d7b304907d7a4ed882a7daaef7726b0c4f335e3a32b9df72c48dad8",
                 "mandatory":  false,
-                "changelog":  "Protección Anti-Downgrade en bibliotecas núcleo compartidas (nunca degrada DLLs más recientes al instalar módulos), actualización por lote sin bloqueos y módulos dinámicos."
+                "changelog":  "Monitor de licencias en tiempo real (heartbeat silencioso cada 2 min con tolerancia offline de 7 dias), proteccion Anti-Downgrade y mejoras de estabilidad."
             },
     "modules":  {
                     "admin":  {
