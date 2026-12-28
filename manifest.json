@@ -1,6 +1,6 @@
 {
     "schemaVersion":  "1.0",
-    "publishedAtUtc":  "2026-12-28T16:21:15Z",
+    "publishedAtUtc":  "2026-12-28T16:21:26Z",
     "hub":  {
                 "version":  "2.0.4",
                 "url":  "https://github.com/ssgarcia44/eclipse-erp-releases/releases/download/hub-v2.0.4/EclipseHub-2.0.4.zip",
@@ -64,13 +64,13 @@
                                 "changelog":  "Monitor de licencias en tiempo real, continuidad de sesion transversal y mejoras de estabilidad CRM v2.0.3."
                             },
                     "conta":  {
-                                  "version":  "2.0.1",
+                                  "version":  "2.0.3",
                                   "minHubVersion":  "2.0.0",
                                   "minDbVersion":  "2026.12.01",
-                                  "url":  "https://github.com/ssgarcia44/eclipse-erp-releases/releases/download/conta-v2.0.1/conta-2.0.1.zip",
-                                  "sha256":  "bb0ac41cdacd7f4526a7d147e24e2a3c11035d05c2dd0128a6b897826ebc6f77",
+                                  "url":  "https://github.com/ssgarcia44/eclipse-erp-releases/releases/download/conta-v2.0.3/conta-2.0.3.zip",
+                                  "sha256":  "3645f72ae9f91b56e6f68a847b62a4fe7f915e4fd20709a25e2344bcaf2f6a48",
                                   "mandatory":  false,
-                                  "changelog":  "Contabilidad NIIF 18, partida doble estricta bimoneda VES/USD y auditoria de asientos certificada."
+                                  "changelog":  "Adaptador de continuidad de sesion para asientos contables NIIF 18, monitor de licencias en tiempo real y estabilidad v2.0.3."
                               },
                     "contacfg":  {
                                      "version":  "2.0.1",
