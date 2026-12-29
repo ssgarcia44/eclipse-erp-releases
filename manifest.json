@@ -1,6 +1,6 @@
 {
     "schemaVersion":  "1.0",
-    "publishedAtUtc":  "2026-12-29T20:32:26Z",
+    "publishedAtUtc":  "2026-12-29T20:32:47Z",
     "hub":  {
                 "version":  "2.0.7",
                 "url":  "https://github.com/ssgarcia44/eclipse-erp-releases/releases/download/hub-v2.0.7/EclipseHub-2.0.7.zip",
@@ -37,13 +37,13 @@
                                   "changelog":  "Selene IA mejorada en pantalla (boton Detener, voz neural, QuickActions, precision SQL) y auto-recuperacion de licencia por HWID."
                               },
                     "purchases":  {
-                                      "version":  "2.0.3",
+                                      "version":  "2.0.4",
                                       "minHubVersion":  "2.0.0",
                                       "minDbVersion":  "2026.12.01",
-                                      "url":  "https://github.com/ssgarcia44/eclipse-erp-releases/releases/download/purchases-v2.0.3/purchases-2.0.3.zip",
-                                      "sha256":  "08cc803381e8ee00e1dd8e765ff43b66f9c56ff3520592e78f3c2c82c345febb",
+                                      "url":  "https://github.com/ssgarcia44/eclipse-erp-releases/releases/download/purchases-v2.0.4/purchases-2.0.4.zip",
+                                      "sha256":  "f71410276c2426b14388fccc729c01470953ebaa360a80110f2f7dc47fa9a35e",
                                       "mandatory":  false,
-                                      "changelog":  "Adaptador de continuidad de sesion para compras/gastos, monitor de licencias en tiempo real y anulacion ACID v2.0.3."
+                                      "changelog":  "Selene IA mejorada en pantalla (boton Detener, voz neural, QuickActions, precision SQL) y auto-recuperacion de licencia por HWID."
                                   },
                     "restaurant":  {
                                        "version":  "2.0.3",
