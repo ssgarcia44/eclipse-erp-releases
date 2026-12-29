@@ -1,12 +1,12 @@
 {
     "schemaVersion":  "1.0",
-    "publishedAtUtc":  "2026-12-29T15:49:34Z",
+    "publishedAtUtc":  "2026-12-29T15:58:25Z",
     "hub":  {
-                "version":  "2.0.5",
-                "url":  "https://github.com/ssgarcia44/eclipse-erp-releases/releases/download/hub-v2.0.5/EclipseHub-2.0.5.zip",
-                "sha256":  "59b450268a6f38fd0e243d35aa51e8ae4b76379140feb64e3ecfa532e8007fec",
+                "version":  "2.0.6",
+                "url":  "https://github.com/ssgarcia44/eclipse-erp-releases/releases/download/hub-v2.0.6/EclipseHub-2.0.6.zip",
+                "sha256":  "6c8b8de4caf905828451d195e3f5c0cd87aee482e23c8868231293e06996d171",
                 "mandatory":  false,
-                "changelog":  "Auto-recuperacion automatica de licencia comercial por HWID y preservacion del serial al suspender/reactivar (sin reingresar clave)."
+                "changelog":  "Correccion de lanzamiento directo de Configuracion General ERP, Portal Web y API Server desde Hub, y whitelist completa en AppInstanceManager."
             },
     "modules":  {
                     "admin":  {
