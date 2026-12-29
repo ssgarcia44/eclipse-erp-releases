@@ -1,6 +1,6 @@
 {
     "schemaVersion":  "1.0",
-    "publishedAtUtc":  "2026-12-29T20:36:22Z",
+    "publishedAtUtc":  "2026-12-29T21:10:47Z",
     "hub":  {
                 "version":  "2.0.7",
                 "url":  "https://github.com/ssgarcia44/eclipse-erp-releases/releases/download/hub-v2.0.7/EclipseHub-2.0.7.zip",
@@ -145,13 +145,13 @@
                                     "changelog":  "Selene IA mejorada en pantalla (boton Detener, voz neural, QuickActions, precision SQL) y auto-recuperacion de licencia por HWID."
                                 },
                     "config":  {
-                                   "version":  "2.0.4",
+                                   "version":  "2.0.5",
                                    "minHubVersion":  "2.0.0",
                                    "minDbVersion":  "2026.12.01",
-                                   "url":  "https://github.com/ssgarcia44/eclipse-erp-releases/releases/download/config-v2.0.4/config-2.0.4.zip",
-                                   "sha256":  "3c386e71cbe5a4f8bf45a915ed31496aaaf366d44eb93518bd7b7c8b5e156a61",
+                                   "url":  "https://github.com/ssgarcia44/eclipse-erp-releases/releases/download/config-v2.0.5/config-2.0.5.zip",
+                                   "sha256":  "05583ef84cd91e8259ba450ad30617a243cad76bdf989adb5b0c69058062a842",
                                    "mandatory":  false,
-                                   "changelog":  "Selene IA mejorada en pantalla (boton Detener, voz neural, QuickActions, precision SQL) y auto-recuperacion de licencia por HWID."
+                                   "changelog":  "Asistente de primer uso con tarjeta 1-clic para Estacion Remota (Eclipse Mesh embebido) y arranque rapido sin timeout SQL."
                                },
                     "api":  {
                                 "version":  "2.0.4",
