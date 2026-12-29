@@ -1,6 +1,6 @@
 {
     "schemaVersion":  "1.0",
-    "publishedAtUtc":  "2026-12-29T20:31:17Z",
+    "publishedAtUtc":  "2026-12-29T20:31:47Z",
     "hub":  {
                 "version":  "2.0.7",
                 "url":  "https://github.com/ssgarcia44/eclipse-erp-releases/releases/download/hub-v2.0.7/EclipseHub-2.0.7.zip",
@@ -10,13 +10,13 @@
             },
     "modules":  {
                     "admin":  {
-                                  "version":  "2.0.4",
+                                  "version":  "2.0.5",
                                   "minHubVersion":  "2.0.0",
                                   "minDbVersion":  "2026.12.01",
-                                  "url":  "https://github.com/ssgarcia44/eclipse-erp-releases/releases/download/admin-v2.0.4/admin-2.0.4.zip",
-                                  "sha256":  "ecb1eb8aa777ee06db93159a1da98f7499a1d34e13612af263ea27fef954491c",
+                                  "url":  "https://github.com/ssgarcia44/eclipse-erp-releases/releases/download/admin-v2.0.5/admin-2.0.5.zip",
+                                  "sha256":  "09f9ef8548ae38429683b8096159acc1164c609a3370de207a080122350bbac2",
                                   "mandatory":  false,
-                                  "changelog":  "Auto-recuperacion automatica de licencia comercial por HWID y preservacion del serial al suspender/reactivar (sin reingresar clave)."
+                                  "changelog":  "Selene IA mejorada (precision SQL multi-token, pluralizacion natural, boton Detener y voz neural) y auto-recuperacion de licencia por HWID."
                               },
                     "pos":  {
                                 "version":  "2.0.3",
