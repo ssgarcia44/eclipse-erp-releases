@@ -1,6 +1,6 @@
 {
     "schemaVersion":  "1.0",
-    "publishedAtUtc":  "2026-12-29T20:32:47Z",
+    "publishedAtUtc":  "2026-12-29T20:33:01Z",
     "hub":  {
                 "version":  "2.0.7",
                 "url":  "https://github.com/ssgarcia44/eclipse-erp-releases/releases/download/hub-v2.0.7/EclipseHub-2.0.7.zip",
@@ -46,13 +46,13 @@
                                       "changelog":  "Selene IA mejorada en pantalla (boton Detener, voz neural, QuickActions, precision SQL) y auto-recuperacion de licencia por HWID."
                                   },
                     "restaurant":  {
-                                       "version":  "2.0.3",
+                                       "version":  "2.0.4",
                                        "minHubVersion":  "2.0.0",
                                        "minDbVersion":  "2026.12.01",
-                                       "url":  "https://github.com/ssgarcia44/eclipse-erp-releases/releases/download/restaurant-v2.0.3/restaurant-2.0.3.zip",
-                                       "sha256":  "314d6b4c9f270925c153a921875048f950fc030f97ea60342bb282ccfd088b5e",
+                                       "url":  "https://github.com/ssgarcia44/eclipse-erp-releases/releases/download/restaurant-v2.0.4/restaurant-2.0.4.zip",
+                                       "sha256":  "a2ee5d5d80b78cdedc20ec78a620087a88945c61eeadb589e62162131c903081",
                                        "mandatory":  false,
-                                       "changelog":  "Monitor de licencias en tiempo real, continuidad de sesion transversal, comandas KDS y estabilidad v2.0.3."
+                                       "changelog":  "Selene IA mejorada en pantalla (boton Detener, voz neural, QuickActions, precision SQL) y auto-recuperacion de licencia por HWID."
                                    },
                     "crm":  {
                                 "version":  "2.0.3",
