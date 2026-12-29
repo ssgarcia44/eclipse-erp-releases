@@ -1,6 +1,6 @@
 {
     "schemaVersion":  "1.0",
-    "publishedAtUtc":  "2026-12-29T20:35:30Z",
+    "publishedAtUtc":  "2026-12-29T20:35:43Z",
     "hub":  {
                 "version":  "2.0.7",
                 "url":  "https://github.com/ssgarcia44/eclipse-erp-releases/releases/download/hub-v2.0.7/EclipseHub-2.0.7.zip",
@@ -154,13 +154,13 @@
                                    "changelog":  "Selene IA mejorada en pantalla (boton Detener, voz neural, QuickActions, precision SQL) y auto-recuperacion de licencia por HWID."
                                },
                     "api":  {
-                                "version":  "2.0.3",
+                                "version":  "2.0.4",
                                 "minHubVersion":  "2.0.0",
                                 "minDbVersion":  "2026.12.01",
-                                "url":  "https://github.com/ssgarcia44/eclipse-erp-releases/releases/download/api-v2.0.3/api-2.0.3.zip",
-                                "sha256":  "4c3318ec8ef1e890fdf9605cd6a963563c97540df803a841d370e0d1a6e96b61",
+                                "url":  "https://github.com/ssgarcia44/eclipse-erp-releases/releases/download/api-v2.0.4/api-2.0.4.zip",
+                                "sha256":  "ea6f78b77634fa380a35f2b0e2e8ec2496b52b101eb1009b48197e4103ca900c",
                                 "mandatory":  false,
-                                "changelog":  "Ecosistema Movil/Mesh endurecido, migracion segura de FKs multiempresa, sesiones y estabilidad Eclipse API v2.0.3."
+                                "changelog":  "Selene IA Movil mejorada (cerebro LLM real sin secuestro FastPath, guard de cifras preciso, voz neural AvaMultilingual y 16 turnos de memoria)."
                             },
                     "web":  {
                                 "version":  "2.0.3",
