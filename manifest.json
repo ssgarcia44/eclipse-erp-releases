@@ -1,6 +1,6 @@
 {
     "schemaVersion":  "1.0",
-    "publishedAtUtc":  "2026-12-29T20:34:51Z",
+    "publishedAtUtc":  "2026-12-29T20:35:01Z",
     "hub":  {
                 "version":  "2.0.7",
                 "url":  "https://github.com/ssgarcia44/eclipse-erp-releases/releases/download/hub-v2.0.7/EclipseHub-2.0.7.zip",
@@ -136,13 +136,13 @@
                                        "changelog":  "Selene IA mejorada en pantalla (boton Detener, voz neural, QuickActions, precision SQL) y auto-recuperacion de licencia por HWID."
                                    },
                     "parking":  {
-                                    "version":  "2.0.3",
+                                    "version":  "2.0.4",
                                     "minHubVersion":  "2.0.0",
                                     "minDbVersion":  "2026.12.01",
-                                    "url":  "https://github.com/ssgarcia44/eclipse-erp-releases/releases/download/parking-v2.0.3/parking-2.0.3.zip",
-                                    "sha256":  "f59270d7acfa1162ab882872e27c9e21f695b0b20d0d1908be7c0cd77f0de523",
+                                    "url":  "https://github.com/ssgarcia44/eclipse-erp-releases/releases/download/parking-v2.0.4/parking-2.0.4.zip",
+                                    "sha256":  "5e71a522030e518863df9b19c51c6afff820f8f52c3da3f72d38e0755a5e13e5",
                                     "mandatory":  false,
-                                    "changelog":  "Monitor de licencias en tiempo real, continuidad de sesion transversal y control de estacionamiento v2.0.3."
+                                    "changelog":  "Selene IA mejorada en pantalla (boton Detener, voz neural, QuickActions, precision SQL) y auto-recuperacion de licencia por HWID."
                                 },
                     "config":  {
                                    "version":  "2.0.3",
