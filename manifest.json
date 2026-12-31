@@ -1,12 +1,12 @@
 {
     "schemaVersion":  "1.0",
-    "publishedAtUtc":  "2026-12-31T21:59:40Z",
+    "publishedAtUtc":  "2026-12-31T22:11:38Z",
     "hub":  {
-                "version":  "2.0.17",
-                "url":  "https://github.com/ssgarcia44/eclipse-erp-releases/releases/download/hub-v2.0.17/EclipseHub-2.0.17.zip",
-                "sha256":  "a0ee52442f9e70e2b308322bb25dcb8f67f7c5e396e90e0b944b2f3b2bcdb727",
+                "version":  "2.0.18",
+                "url":  "https://github.com/ssgarcia44/eclipse-erp-releases/releases/download/hub-v2.0.18/EclipseHub-2.0.18.zip",
+                "sha256":  "2994dcbf72b1d6bcfb4256cfc4b9c5399ac29e37d3b3486579e5032452ecac37",
                 "mandatory":  false,
-                "changelog":  "Splash y tarjetas de carga animados a 60 FPS en hilo STA dedicado (cero congelamientos ni flashes en blanco/negro). Hub con sondeo automatico cada 3 min y notificaciones flotantes en vivo."
+                "changelog":  "Restaurada la animacion completa de 3 fases del Splash de entrada del Hub y transicion fluida Login a Hub a 60 FPS."
             },
     "modules":  {
                     "admin":  {
