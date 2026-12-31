@@ -1,6 +1,6 @@
 {
     "schemaVersion":  "1.0",
-    "publishedAtUtc":  "2026-12-29T21:34:28Z",
+    "publishedAtUtc":  "2026-12-31T21:24:16Z",
     "hub":  {
                 "version":  "2.0.7",
                 "url":  "https://github.com/ssgarcia44/eclipse-erp-releases/releases/download/hub-v2.0.7/EclipseHub-2.0.7.zip",
@@ -145,13 +145,13 @@
                                     "changelog":  "Selene IA mejorada en pantalla (boton Detener, voz neural, QuickActions, precision SQL) y auto-recuperacion de licencia por HWID."
                                 },
                     "config":  {
-                                   "version":  "2.0.6",
+                                   "version":  "2.0.16",
                                    "minHubVersion":  "2.0.0",
                                    "minDbVersion":  "2026.12.01",
-                                   "url":  "https://github.com/ssgarcia44/eclipse-erp-releases/releases/download/config-v2.0.6/config-2.0.6.zip",
-                                   "sha256":  "c99dc05070da78d4df9f1af876123797dcb4af7624614956dcc46ef678997164",
+                                   "url":  "https://github.com/ssgarcia44/eclipse-erp-releases/releases/download/config-v2.0.16/config-2.0.16.zip",
+                                   "sha256":  "53088b72f6bb6ff98f0b185c4cd76dfef415100e26a37baad35283b9d143d60d",
                                    "mandatory":  false,
-                                   "changelog":  "Cache cross-process de esquema SQL, fix de cierre del asistente remoto y arranque rapido."
+                                   "changelog":  "Reordenamiento en 7 categorias (Verticales + Hoteleria PMS), nuevo panel Roles y Permisos RBAC de 3 estados, sin duplicidades ni barras legadas."
                                },
                     "api":  {
                                 "version":  "2.0.4",
