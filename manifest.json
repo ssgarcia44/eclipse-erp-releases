@@ -1,6 +1,6 @@
 {
     "schemaVersion":  "1.0",
-    "publishedAtUtc":  "2026-12-31T21:58:50Z",
+    "publishedAtUtc":  "2026-12-31T21:59:01Z",
     "hub":  {
                 "version":  "2.0.17",
                 "url":  "https://github.com/ssgarcia44/eclipse-erp-releases/releases/download/hub-v2.0.17/EclipseHub-2.0.17.zip",
@@ -136,13 +136,13 @@
                                        "changelog":  "Splash y tarjetas de carga animados a 60 FPS en hilo STA dedicado (cero congelamientos ni flashes en blanco/negro). Hub con sondeo automatico cada 3 min y notificaciones flotantes en vivo."
                                    },
                     "parking":  {
-                                    "version":  "2.0.4",
+                                    "version":  "2.0.17",
                                     "minHubVersion":  "2.0.0",
                                     "minDbVersion":  "2026.12.01",
-                                    "url":  "https://github.com/ssgarcia44/eclipse-erp-releases/releases/download/parking-v2.0.4/parking-2.0.4.zip",
-                                    "sha256":  "5e71a522030e518863df9b19c51c6afff820f8f52c3da3f72d38e0755a5e13e5",
+                                    "url":  "https://github.com/ssgarcia44/eclipse-erp-releases/releases/download/parking-v2.0.17/parking-2.0.17.zip",
+                                    "sha256":  "0273cbfb9bae746b43ddb46aefae2ae85441727c6985b887f0e36b4447cbb25e",
                                     "mandatory":  false,
-                                    "changelog":  "Selene IA mejorada en pantalla (boton Detener, voz neural, QuickActions, precision SQL) y auto-recuperacion de licencia por HWID."
+                                    "changelog":  "Splash y tarjetas de carga animados a 60 FPS en hilo STA dedicado (cero congelamientos ni flashes en blanco/negro). Hub con sondeo automatico cada 3 min y notificaciones flotantes en vivo."
                                 },
                     "config":  {
                                    "version":  "2.0.17",
