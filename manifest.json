@@ -1,6 +1,6 @@
 {
     "schemaVersion":  "1.0",
-    "publishedAtUtc":  "2026-12-31T21:56:18Z",
+    "publishedAtUtc":  "2026-12-31T21:56:32Z",
     "hub":  {
                 "version":  "2.0.17",
                 "url":  "https://github.com/ssgarcia44/eclipse-erp-releases/releases/download/hub-v2.0.17/EclipseHub-2.0.17.zip",
@@ -145,13 +145,13 @@
                                     "changelog":  "Selene IA mejorada en pantalla (boton Detener, voz neural, QuickActions, precision SQL) y auto-recuperacion de licencia por HWID."
                                 },
                     "config":  {
-                                   "version":  "2.0.16",
+                                   "version":  "2.0.17",
                                    "minHubVersion":  "2.0.0",
                                    "minDbVersion":  "2026.12.01",
-                                   "url":  "https://github.com/ssgarcia44/eclipse-erp-releases/releases/download/config-v2.0.16/config-2.0.16.zip",
-                                   "sha256":  "53088b72f6bb6ff98f0b185c4cd76dfef415100e26a37baad35283b9d143d60d",
+                                   "url":  "https://github.com/ssgarcia44/eclipse-erp-releases/releases/download/config-v2.0.17/config-2.0.17.zip",
+                                   "sha256":  "e19b2697095537e0c5bc3a01f47d686c8f604de8addc01132f1068c66003550b",
                                    "mandatory":  false,
-                                   "changelog":  "Reordenamiento en 7 categorias (Verticales + Hoteleria PMS), nuevo panel Roles y Permisos RBAC de 3 estados, sin duplicidades ni barras legadas."
+                                   "changelog":  "Splash y tarjetas de carga animados a 60 FPS en hilo STA dedicado (cero congelamientos ni flashes en blanco/negro). Hub con sondeo automatico cada 3 min y notificaciones flotantes en vivo."
                                },
                     "api":  {
                                 "version":  "2.0.4",
