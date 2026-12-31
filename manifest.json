@@ -1,6 +1,6 @@
 {
     "schemaVersion":  "1.0",
-    "publishedAtUtc":  "2026-12-31T21:24:55Z",
+    "publishedAtUtc":  "2026-12-31T21:25:06Z",
     "hub":  {
                 "version":  "2.0.7",
                 "url":  "https://github.com/ssgarcia44/eclipse-erp-releases/releases/download/hub-v2.0.7/EclipseHub-2.0.7.zip",
@@ -37,13 +37,13 @@
                                   "changelog":  "Splash unico sin doble carga y validacion RBAC de 3 estados con autorizacion de supervisor al modificar escalas de precio."
                               },
                     "purchases":  {
-                                      "version":  "2.0.4",
+                                      "version":  "2.0.16",
                                       "minHubVersion":  "2.0.0",
                                       "minDbVersion":  "2026.12.01",
-                                      "url":  "https://github.com/ssgarcia44/eclipse-erp-releases/releases/download/purchases-v2.0.4/purchases-2.0.4.zip",
-                                      "sha256":  "f71410276c2426b14388fccc729c01470953ebaa360a80110f2f7dc47fa9a35e",
+                                      "url":  "https://github.com/ssgarcia44/eclipse-erp-releases/releases/download/purchases-v2.0.16/purchases-2.0.16.zip",
+                                      "sha256":  "b4451763d66dfb78f9fea73dcdbf1e484f8925ce012b647511c968bb74885748",
                                       "mandatory":  false,
-                                      "changelog":  "Selene IA mejorada en pantalla (boton Detener, voz neural, QuickActions, precision SQL) y auto-recuperacion de licencia por HWID."
+                                      "changelog":  "Splash unico sin doble carga y validacion RBAC de 3 estados con autorizacion de supervisor al anular compras."
                                   },
                     "restaurant":  {
                                        "version":  "2.0.4",
