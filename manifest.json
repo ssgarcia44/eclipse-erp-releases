@@ -1,6 +1,6 @@
 {
     "schemaVersion":  "1.0",
-    "publishedAtUtc":  "2026-12-31T21:56:44Z",
+    "publishedAtUtc":  "2026-12-31T21:56:55Z",
     "hub":  {
                 "version":  "2.0.17",
                 "url":  "https://github.com/ssgarcia44/eclipse-erp-releases/releases/download/hub-v2.0.17/EclipseHub-2.0.17.zip",
@@ -19,13 +19,13 @@
                                   "changelog":  "Splash y tarjetas de carga animados a 60 FPS en hilo STA dedicado (cero congelamientos ni flashes en blanco/negro). Hub con sondeo automatico cada 3 min y notificaciones flotantes en vivo."
                               },
                     "pos":  {
-                                "version":  "2.0.16",
+                                "version":  "2.0.17",
                                 "minHubVersion":  "2.0.0",
                                 "minDbVersion":  "2026.12.01",
-                                "url":  "https://github.com/ssgarcia44/eclipse-erp-releases/releases/download/pos-v2.0.16/pos-2.0.16.zip",
-                                "sha256":  "d3c5e78d8aafe4a691106c7ce883695a20f730e17e15142fe87c368b039b791f",
+                                "url":  "https://github.com/ssgarcia44/eclipse-erp-releases/releases/download/pos-v2.0.17/pos-2.0.17.zip",
+                                "sha256":  "0e71227f9f3c83cccf9da824cf42f00c1b0911118afe9b9ac1ff414c7411f47b",
                                 "mandatory":  false,
-                                "changelog":  "Cambio instantaneo Mesas \u003c-\u003e Productos (salto automatico y atajos F2/Esc) e integracion RBAC con autorizacion de supervisor en ventas sin stock y anulaciones."
+                                "changelog":  "Splash y tarjetas de carga animados a 60 FPS en hilo STA dedicado (cero congelamientos ni flashes en blanco/negro). Hub con sondeo automatico cada 3 min y notificaciones flotantes en vivo."
                             },
                     "sales":  {
                                   "version":  "2.0.16",
