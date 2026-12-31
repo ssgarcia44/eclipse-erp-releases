@@ -1,6 +1,6 @@
 {
     "schemaVersion":  "1.0",
-    "publishedAtUtc":  "2026-12-31T21:24:30Z",
+    "publishedAtUtc":  "2026-12-31T21:24:43Z",
     "hub":  {
                 "version":  "2.0.7",
                 "url":  "https://github.com/ssgarcia44/eclipse-erp-releases/releases/download/hub-v2.0.7/EclipseHub-2.0.7.zip",
@@ -19,13 +19,13 @@
                                   "changelog":  "Splash unico sin doble carga, pestana Costos antes de Precios e integracion RBAC con autorizacion de supervisor en eliminar articulos y cierre mensual."
                               },
                     "pos":  {
-                                "version":  "2.0.4",
+                                "version":  "2.0.16",
                                 "minHubVersion":  "2.0.0",
                                 "minDbVersion":  "2026.12.01",
-                                "url":  "https://github.com/ssgarcia44/eclipse-erp-releases/releases/download/pos-v2.0.4/pos-2.0.4.zip",
-                                "sha256":  "50c75f001fc4e11f99d338c9ee98b21f962092b14e1251af33ba062f5dfd02bb",
+                                "url":  "https://github.com/ssgarcia44/eclipse-erp-releases/releases/download/pos-v2.0.16/pos-2.0.16.zip",
+                                "sha256":  "d3c5e78d8aafe4a691106c7ce883695a20f730e17e15142fe87c368b039b791f",
                                 "mandatory":  false,
-                                "changelog":  "Selene IA mejorada en pantalla (boton Detener, voz neural, QuickActions, precision SQL) y auto-recuperacion de licencia por HWID."
+                                "changelog":  "Cambio instantaneo Mesas \u003c-\u003e Productos (salto automatico y atajos F2/Esc) e integracion RBAC con autorizacion de supervisor en ventas sin stock y anulaciones."
                             },
                     "sales":  {
                                   "version":  "2.0.5",
