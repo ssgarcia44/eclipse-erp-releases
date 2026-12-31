@@ -1,6 +1,6 @@
 {
     "schemaVersion":  "1.0",
-    "publishedAtUtc":  "2026-12-31T21:24:43Z",
+    "publishedAtUtc":  "2026-12-31T21:24:55Z",
     "hub":  {
                 "version":  "2.0.7",
                 "url":  "https://github.com/ssgarcia44/eclipse-erp-releases/releases/download/hub-v2.0.7/EclipseHub-2.0.7.zip",
@@ -28,13 +28,13 @@
                                 "changelog":  "Cambio instantaneo Mesas \u003c-\u003e Productos (salto automatico y atajos F2/Esc) e integracion RBAC con autorizacion de supervisor en ventas sin stock y anulaciones."
                             },
                     "sales":  {
-                                  "version":  "2.0.5",
+                                  "version":  "2.0.16",
                                   "minHubVersion":  "2.0.0",
                                   "minDbVersion":  "2026.12.01",
-                                  "url":  "https://github.com/ssgarcia44/eclipse-erp-releases/releases/download/sales-v2.0.5/sales-2.0.5.zip",
-                                  "sha256":  "f07581ca104276feeb94a695fa885a23266f9edea6b2dcf1fd80f0107d62b3db",
+                                  "url":  "https://github.com/ssgarcia44/eclipse-erp-releases/releases/download/sales-v2.0.16/sales-2.0.16.zip",
+                                  "sha256":  "4ae322a7580312adb7a85dd0136ea9d9def2b77fca852c91547534229a8af08b",
                                   "mandatory":  false,
-                                  "changelog":  "Cache cross-process de esquema SQL para apertura rapida remota y logging diagnostico en sales_error.log."
+                                  "changelog":  "Splash unico sin doble carga y validacion RBAC de 3 estados con autorizacion de supervisor al modificar escalas de precio."
                               },
                     "purchases":  {
                                       "version":  "2.0.4",
