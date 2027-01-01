@@ -1,6 +1,6 @@
 {
     "schemaVersion":  "1.0",
-    "publishedAtUtc":  "2027-01-01T20:21:47Z",
+    "publishedAtUtc":  "2027-01-01T20:21:59Z",
     "hub":  {
                 "version":  "2.0.20",
                 "url":  "https://github.com/ssgarcia44/eclipse-erp-releases/releases/download/hub-v2.0.20/EclipseHub-2.0.20.zip",
@@ -154,13 +154,13 @@
                                    "changelog":  "Multi-Sucursal Completo: Opcion A (centralizado LAN/Mesh con stock real por Depositos.SucursalId) + Opcion B Modo 3 Distribuido (API Keys SHA-256 por sucursal, sincronizacion bidireccional idempotente de ventas POS/facturas/compras/clientes/proveedores/cobros CxC/traslados, pull paginado con cursores, consola Sync y generador de API Key en Configuracion ERP)."
                                },
                     "api":  {
-                                "version":  "2.0.4",
+                                "version":  "2.0.20",
                                 "minHubVersion":  "2.0.0",
                                 "minDbVersion":  "2026.12.01",
-                                "url":  "https://github.com/ssgarcia44/eclipse-erp-releases/releases/download/api-v2.0.4/api-2.0.4.zip",
-                                "sha256":  "ea6f78b77634fa380a35f2b0e2e8ec2496b52b101eb1009b48197e4103ca900c",
+                                "url":  "https://github.com/ssgarcia44/eclipse-erp-releases/releases/download/api-v2.0.20/api-2.0.20.zip",
+                                "sha256":  "1ed54fd574a1aba35f1af07d89f328c0c4400f306809344389ecde8f757b10a1",
                                 "mandatory":  false,
-                                "changelog":  "Selene IA Movil mejorada (cerebro LLM real sin secuestro FastPath, guard de cifras preciso, voz neural AvaMultilingual y 16 turnos de memoria)."
+                                "changelog":  "Multi-Sucursal Completo: Opcion A (centralizado LAN/Mesh con stock real por Depositos.SucursalId) + Opcion B Modo 3 Distribuido (API Keys SHA-256 por sucursal, sincronizacion bidireccional idempotente de ventas POS/facturas/compras/clientes/proveedores/cobros CxC/traslados, pull paginado con cursores, consola Sync y generador de API Key en Configuracion ERP)."
                             },
                     "web":  {
                                 "version":  "2.0.4",
