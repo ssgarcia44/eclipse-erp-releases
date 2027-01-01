@@ -1,6 +1,6 @@
 {
     "schemaVersion":  "1.0",
-    "publishedAtUtc":  "2027-01-01T19:50:18Z",
+    "publishedAtUtc":  "2027-01-01T19:50:29Z",
     "hub":  {
                 "version":  "2.0.19",
                 "url":  "https://github.com/ssgarcia44/eclipse-erp-releases/releases/download/hub-v2.0.19/EclipseHub-2.0.19.zip",
@@ -28,13 +28,13 @@
                                 "changelog":  "Login Offline Seguro (boveda AES-256-GCM ligada al HWID con gracia de 7 dias y bloqueo anti fuerza bruta), Circuit-Breaker SQL de arranque rapido sin esperas de 45s y Modo Contingencia Offline completo en Hub, POS y Ventas con reconexion automatica."
                             },
                     "sales":  {
-                                  "version":  "2.0.17",
+                                  "version":  "2.0.19",
                                   "minHubVersion":  "2.0.0",
                                   "minDbVersion":  "2026.12.01",
-                                  "url":  "https://github.com/ssgarcia44/eclipse-erp-releases/releases/download/sales-v2.0.17/sales-2.0.17.zip",
-                                  "sha256":  "a19d4d24f920f1914d445042e553979c573a42ac42660f58c591aef529d67f2a",
+                                  "url":  "https://github.com/ssgarcia44/eclipse-erp-releases/releases/download/sales-v2.0.19/sales-2.0.19.zip",
+                                  "sha256":  "e5fb3f98a46e59b001f60bcb72bd7db83aecb181360c5cca0b6ded92bc2cec76",
                                   "mandatory":  false,
-                                  "changelog":  "Splash y tarjetas de carga animados a 60 FPS en hilo STA dedicado (cero congelamientos ni flashes en blanco/negro). Hub con sondeo automatico cada 3 min y notificaciones flotantes en vivo."
+                                  "changelog":  "Login Offline Seguro (boveda AES-256-GCM ligada al HWID con gracia de 7 dias y bloqueo anti fuerza bruta), Circuit-Breaker SQL de arranque rapido sin esperas de 45s y Modo Contingencia Offline completo en Hub, POS y Ventas con reconexion automatica."
                               },
                     "purchases":  {
                                       "version":  "2.0.17",
