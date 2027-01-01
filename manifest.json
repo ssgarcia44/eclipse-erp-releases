@@ -1,12 +1,12 @@
 {
     "schemaVersion":  "1.0",
-    "publishedAtUtc":  "2027-01-01T20:40:20Z",
+    "publishedAtUtc":  "2027-01-01T21:06:37Z",
     "hub":  {
-                "version":  "2.0.21",
-                "url":  "https://github.com/ssgarcia44/eclipse-erp-releases/releases/download/hub-v2.0.21/EclipseHub-2.0.21.zip",
-                "sha256":  "2a7820fdb744ec650880d79ed7a2d07797de72c44aca04f4c22fa9f8f7a79ad7",
+                "version":  "2.0.22",
+                "url":  "https://github.com/ssgarcia44/eclipse-erp-releases/releases/download/hub-v2.0.22/EclipseHub-2.0.22.zip",
+                "sha256":  "7e0616e027fe800c7b108d304a6c7c1a8df3ac9c0b5527ed1b7f72f8170fe823",
                 "mandatory":  false,
-                "changelog":  "Manual de Usuario completamente actualizado (13 capitulos PDF) incluido en el paquete + Multi-Sucursal y Login Offline Seguro."
+                "changelog":  "Notificación flotante de actualizaciones con botón Descartar persistente (no vuelve a aparecer hasta que exista una versión más nueva, manteniendo acceso desde el botón de nube)."
             },
     "modules":  {
                     "admin":  {
