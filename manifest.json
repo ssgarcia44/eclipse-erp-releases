@@ -1,6 +1,6 @@
 {
     "schemaVersion":  "1.0",
-    "publishedAtUtc":  "2027-01-01T20:22:07Z",
+    "publishedAtUtc":  "2027-01-01T20:22:16Z",
     "hub":  {
                 "version":  "2.0.20",
                 "url":  "https://github.com/ssgarcia44/eclipse-erp-releases/releases/download/hub-v2.0.20/EclipseHub-2.0.20.zip",
@@ -28,13 +28,13 @@
                                 "changelog":  "Multi-Sucursal Completo: Opcion A (centralizado LAN/Mesh con stock real por Depositos.SucursalId) + Opcion B Modo 3 Distribuido (API Keys SHA-256 por sucursal, sincronizacion bidireccional idempotente de ventas POS/facturas/compras/clientes/proveedores/cobros CxC/traslados, pull paginado con cursores, consola Sync y generador de API Key en Configuracion ERP)."
                             },
                     "sales":  {
-                                  "version":  "2.0.19",
+                                  "version":  "2.0.20",
                                   "minHubVersion":  "2.0.0",
                                   "minDbVersion":  "2026.12.01",
-                                  "url":  "https://github.com/ssgarcia44/eclipse-erp-releases/releases/download/sales-v2.0.19/sales-2.0.19.zip",
-                                  "sha256":  "e5fb3f98a46e59b001f60bcb72bd7db83aecb181360c5cca0b6ded92bc2cec76",
+                                  "url":  "https://github.com/ssgarcia44/eclipse-erp-releases/releases/download/sales-v2.0.20/sales-2.0.20.zip",
+                                  "sha256":  "7a0d33d0a8501d177bae509e96d4eaecc780eab18fb7ecdd544141a6928a3d2f",
                                   "mandatory":  false,
-                                  "changelog":  "Login Offline Seguro (boveda AES-256-GCM ligada al HWID con gracia de 7 dias y bloqueo anti fuerza bruta), Circuit-Breaker SQL de arranque rapido sin esperas de 45s y Modo Contingencia Offline completo en Hub, POS y Ventas con reconexion automatica."
+                                  "changelog":  "Multi-Sucursal Completo: Opcion A (centralizado LAN/Mesh con stock real por Depositos.SucursalId) + Opcion B Modo 3 Distribuido (API Keys SHA-256 por sucursal, sincronizacion bidireccional idempotente de ventas POS/facturas/compras/clientes/proveedores/cobros CxC/traslados, pull paginado con cursores, consola Sync y generador de API Key en Configuracion ERP)."
                               },
                     "purchases":  {
                                       "version":  "2.0.17",
