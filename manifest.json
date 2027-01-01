@@ -1,6 +1,6 @@
 {
     "schemaVersion":  "1.0",
-    "publishedAtUtc":  "2027-01-01T21:16:52Z",
+    "publishedAtUtc":  "2027-01-01T21:17:15Z",
     "hub":  {
                 "version":  "2.0.23",
                 "url":  "https://github.com/ssgarcia44/eclipse-erp-releases/releases/download/hub-v2.0.23/EclipseHub-2.0.23.zip",
@@ -145,13 +145,13 @@
                                     "changelog":  "Splash y tarjetas de carga animados a 60 FPS en hilo STA dedicado (cero congelamientos ni flashes en blanco/negro). Hub con sondeo automatico cada 3 min y notificaciones flotantes en vivo."
                                 },
                     "config":  {
-                                   "version":  "2.0.21",
+                                   "version":  "2.0.22",
                                    "minHubVersion":  "2.0.0",
                                    "minDbVersion":  "2026.12.01",
-                                   "url":  "https://github.com/ssgarcia44/eclipse-erp-releases/releases/download/config-v2.0.21/config-2.0.21.zip",
-                                   "sha256":  "9db6aeada16874e29e69f91eb6ba7e0f2a30915fda75065079a5c16c84628d6d",
+                                   "url":  "https://github.com/ssgarcia44/eclipse-erp-releases/releases/download/config-v2.0.22/config-2.0.22.zip",
+                                   "sha256":  "bfe8762b731b92a109e0dc7634dc7ec0ff019ac5e1ef31b787e08c125ccd7c43",
                                    "mandatory":  false,
-                                   "changelog":  "Nuevo boton \u0027MANUAL TECNICO\u0027 integrado en Configuracion ERP + Manual Tecnico de Instalacion y Configuracion completo (10 capitulos PDF cubriendo SQL, Mesh, Modo 3 y las 36 secciones)."
+                                   "changelog":  "Manual Técnico de Instalación y Configuración rediseñado con logo oficial e identidad corporativa de Eclipse ERP (portada full-bleed, bloques de código sin scroll, encabezados/pies numerados y maquetación profesional)."
                                },
                     "api":  {
                                 "version":  "2.0.20",
